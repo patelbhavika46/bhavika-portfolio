@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const icons = require\\('D:/bhavika-portfolio/node_modules/react-icons/si/index.mjs'\\); console.log\\(Object.keys\\(icons\\).filter\\(k => k.toLowerCase\\(\\).includes\\('vscode'\\) || k.toLowerCase\\(\\).includes\\('visual'\\)\\)\\)\")",
+      "Bash(node *)"
+    ]
+  }
+}
